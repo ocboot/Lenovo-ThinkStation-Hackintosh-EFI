@@ -1,0 +1,43 @@
+{
+  "repo": "Lenovo-ThinkStation-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Lenovo ThinkStation",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo ThinkStation (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "lenovo",
+    "thinkstation"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkStation/ThinkStation P310 Tower",
+      "slug": "lenovo-thinkstation-p310-efi",
+      "title_en": "Lenovo ThinkStation P310",
+      "folder": "Lenovo-ThinkStation-P310",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkStation/ThinkStation P340 Tiny",
+      "slug": "lenovo-thinkstation-p340-tiny-efi",
+      "title_en": "Lenovo ThinkStation P340 Tiny",
+      "folder": "Lenovo-ThinkStation-P340-Tiny",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkStation/ThinkStation p360 Tiny ",
+      "slug": "lenovo-thinkstation-p360-tiny-efi",
+      "title_en": "Lenovo ThinkStation p360 Tiny",
+      "folder": "Lenovo-ThinkStation-p360-Tiny",
+      "version": "1.0.8"
+    }
+  ]
+}
