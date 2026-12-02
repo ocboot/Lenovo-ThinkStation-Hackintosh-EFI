@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Lenovo ThinkStation P310** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkStation-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkStation-P310-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkstation-p310-efi/)
-- **Lenovo ThinkStation P340 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkStation-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkStation-P340-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkstation-p340-tiny-efi/)
-- **Lenovo ThinkStation p360 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkStation-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkStation-p360-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkstation-p360-tiny-efi/)
+- **Lenovo ThinkStation P310** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkStation-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkStation-P310-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkstation-p310-hackintosh-efi/)
+- **Lenovo ThinkStation P340 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkStation-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkStation-P340-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkstation-p340-tiny-hackintosh-efi/)
+- **Lenovo ThinkStation p360 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkStation-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkStation-p360-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkstation-p360-tiny-hackintosh-efi/)
 
 ## Installation Guide
 
